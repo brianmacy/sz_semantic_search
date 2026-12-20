@@ -281,7 +281,6 @@ See the documentation:
 
 ## Credits
 
-Conversion based on Sz's native embedding support as implemented in:
-- `~/dev/G2/th4/tests/functional/feature/embeddingFeatures.cpp`
+Conversion based on:
 - Sz SEMANTIC_VALUE feature type (FTYPE_ID 99)
 - PostgreSQL pgvector extension
