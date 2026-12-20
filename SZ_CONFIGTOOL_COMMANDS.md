@@ -376,7 +376,7 @@ getConfigRegistry json
 
 ## Related Files
 
-- sz_configtool source: `~/dev/G2/dev/apps/g2/python/sz-python-tools/sz_tools/sz_configtool`
+- `sz_configtool`: installed with the Senzing SDK tools package (`senzingsdk-tools`)
 - Python alternative: `enable_semantic_candidates.py` (automated config modification)
 
 ## Getting Help
